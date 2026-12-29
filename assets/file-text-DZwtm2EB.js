@@ -1,4 +1,4 @@
-import{c as a}from"./archivos-5CT-ZJbi.js";/**
+import{c as a}from"./archivos-CHEISeeu.js";/**
  * @license lucide-react v1.61.0 - ISC
  *
  * This source code is licensed under the ISC license.
